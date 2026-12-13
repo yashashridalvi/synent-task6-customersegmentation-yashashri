@@ -50,12 +50,19 @@ The project uses:
 **Final Silhouette Score:** 0.5547
 
 ## Key Findings
+
 **Customer Segment Insights:**
+
 1.Highest spending cluster: 1
+
 2.Average spending score: 82.13
+
 3. Lowest spending cluster: 3
+
 4. Avearge spending score: 17.11
+
 5. Highest income cluster: 3
+
 6.Average income:88.20
 
 ## Business Recommendations
