@@ -45,12 +45,18 @@ The project uses:
 - Elbow Method to examine within-cluster sum of squares.
 - Silhouette Score to assess cluster separation.
 
-**Selected number of clusters:** To be updated after analysis.
+**Selected number of clusters:** 5
 
-**Final Silhouette Score:** To be updated after model execution.
+**Final Silhouette Score:** 0.5547
 
 ## Key Findings
-To be updated based on the actual cluster profiles and visualizations.
+**Customer Segment Insights:**
+1.Highest spending cluster: 1
+2.Average spending score: 82.13
+3. Lowest spending cluster: 3
+4. Avearge spending score: 17.11
+5. Highest income cluster: 3
+6.Average income:88.20
 
 ## Business Recommendations
 Potential recommendations include:
@@ -58,8 +64,6 @@ Potential recommendations include:
 - Personalized promotions for high-income, low-spending customers.
 - Value-based offers for customers with lower income and spending.
 - Targeted engagement campaigns for moderate-spending customers.
-
-Final recommendations will be based on the observed customer segments.
 
 ## Project Structure
 - `data/`: Original dataset
@@ -75,4 +79,5 @@ Final recommendations will be based on the observed customer segments.
 5. Run all notebook cells.
 
 ## Conclusion
+
 This project demonstrates how unsupervised machine learning can identify customer groups based on behavioural characteristics and translate analytical results into practical marketing recommendations.
