@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+scipy
+joblib
+jupyter
+
+
+Install everything using: 
+pip install -r requirements.txt
